@@ -974,6 +974,8 @@
   "core.setting.summary.items": "{count} 项",
   "core.setting.sections.basic.title": "基本设置",
   "core.setting.sections.basic.language": "首选语言",
+  "core.setting.sections.basic.logo_light": "浅色主题 Logo",
+  "core.setting.sections.basic.logo_dark": "深色主题 Logo",
   "core.setting.sections.seo.title": "SEO",
   "core.setting.sections.seo.indexing": "搜索引擎收录",
   "core.setting.sections.seo.indexing_allowed": "允许收录",

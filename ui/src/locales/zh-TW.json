@@ -963,6 +963,8 @@
   "core.setting.summary.items": "{count} 項",
   "core.setting.sections.basic.title": "基本設定",
   "core.setting.sections.basic.language": "首選語言",
+  "core.setting.sections.basic.logo_light": "淺色主題 Logo",
+  "core.setting.sections.basic.logo_dark": "深色主題 Logo",
   "core.setting.sections.seo.title": "SEO",
   "core.setting.sections.seo.indexing": "搜尋引擎收錄",
   "core.setting.sections.seo.indexing_allowed": "允許收錄",

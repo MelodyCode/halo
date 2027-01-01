@@ -965,6 +965,8 @@
   "core.setting.summary.items": "{count} item | {count} items",
   "core.setting.sections.basic.title": "General",
   "core.setting.sections.basic.language": "Language",
+  "core.setting.sections.basic.logo_light": "Light theme logo",
+  "core.setting.sections.basic.logo_dark": "Dark theme logo",
   "core.setting.sections.seo.title": "SEO",
   "core.setting.sections.seo.indexing": "Search engine indexing",
   "core.setting.sections.seo.indexing_allowed": "Allowed",

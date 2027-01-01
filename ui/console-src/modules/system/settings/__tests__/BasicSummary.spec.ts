@@ -29,20 +29,44 @@ describe("BasicSummary", () => {
     );
   });
 
+  it("labels the light and dark logo previews for assistive tech and tooltips", () => {
+    const wrapper = mountSummary({
+      title: "Halo",
+      logo: "https://example.com/light.png",
+      darkLogo: "https://example.com/dark.png",
+    });
+
+    const lightPreview = wrapper.get('[data-theme="light"]');
+    const darkPreview = wrapper.get('[data-theme="dark"]');
+
+    expect(lightPreview.attributes("title")).toBe("Light theme logo");
+    expect(lightPreview.attributes("aria-label")).toBe("Light theme logo");
+    expect(darkPreview.attributes("title")).toBe("Dark theme logo");
+    expect(darkPreview.attributes("aria-label")).toBe("Dark theme logo");
+  });
+
   it("keeps the single preview when only a light logo is configured", () => {
     const wrapper = mountSummary({
       title: "Halo",
       logo: "https://example.com/light.png",
     });
 
-    expect(wrapper.find('[data-theme="light"] img').exists()).toBe(true);
+    const lightPreview = wrapper.get('[data-theme="light"]');
+
+    expect(lightPreview.find("img").exists()).toBe(true);
+    expect(lightPreview.attributes("title")).toBe("Light theme logo");
+    expect(lightPreview.attributes("aria-label")).toBe("Light theme logo");
     expect(wrapper.find('[data-theme="dark"]').exists()).toBe(false);
   });
 
   it("falls back to the title initial without logos", () => {
     const wrapper = mountSummary({ title: "Halo" });
 
-    expect(wrapper.get('[data-theme="light"]').text()).toBe("H");
+    const lightPreview = wrapper.get('[data-theme="light"]');
+
+    expect(lightPreview.text()).toBe("H");
+    expect(lightPreview.attributes("title")).toBe("Light theme logo");
+    expect(lightPreview.attributes("aria-label")).toBe("Light theme logo");
     expect(wrapper.find('[data-theme="dark"]').exists()).toBe(false);
   });
 });

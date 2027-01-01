@@ -25,6 +25,22 @@ class SiteSettingVoTest {
     }
 
     @Test
+    void fallsBackToLogoWhenDarkLogoIsAbsent() {
+        var site = SiteSettingVo.from(Map.of("basic", "{\"logo\":\"/logo.png\"}"));
+
+        assertThat(site.logo()).isEqualTo("/logo.png");
+        assertThat(site.darkLogo()).isEqualTo("/logo.png");
+    }
+
+    @Test
+    void fallsBackToLogoWhenDarkLogoIsNull() {
+        var site = SiteSettingVo.from(Map.of("basic", "{\"logo\":\"/logo.png\",\"darkLogo\":null}"));
+
+        assertThat(site.logo()).isEqualTo("/logo.png");
+        assertThat(site.darkLogo()).isEqualTo("/logo.png");
+    }
+
+    @Test
     void keepsDarkLogoWhenLogoIsMissing() {
         var site = SiteSettingVo.from(Map.of("basic", "{\"darkLogo\":\"/dark-logo.png\"}"));
 
