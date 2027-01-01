@@ -774,6 +774,8 @@
   "core.setting.summary.items": "{count} elemento | {count} elementos",
   "core.setting.sections.basic.title": "Ajustes básicos",
   "core.setting.sections.basic.language": "Idioma",
+  "core.setting.sections.basic.logo_light": "Logo del tema claro",
+  "core.setting.sections.basic.logo_dark": "Logo del tema oscuro",
   "core.setting.sections.seo.title": "SEO",
   "core.setting.sections.seo.indexing": "Indexación en motores de búsqueda",
   "core.setting.sections.seo.indexing_allowed": "Permitido",

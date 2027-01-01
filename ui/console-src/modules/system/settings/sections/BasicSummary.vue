@@ -32,6 +32,9 @@ const language = computed(() => {
       <div class="flex flex-none items-center gap-1.5">
         <div
           data-theme="light"
+          role="img"
+          :title="$t('core.setting.sections.basic.logo_light')"
+          :aria-label="$t('core.setting.sections.basic.logo_light')"
           class="bg-surface-subtle ring-border rounded-base flex size-[42px] items-center justify-center overflow-hidden ring-1"
         >
           <img
@@ -47,6 +50,9 @@ const language = computed(() => {
         <div
           v-if="text('darkLogo')"
           data-theme="dark"
+          role="img"
+          :title="$t('core.setting.sections.basic.logo_dark')"
+          :aria-label="$t('core.setting.sections.basic.logo_dark')"
           class="bg-surface ring-border rounded-base flex size-[42px] items-center justify-center overflow-hidden ring-1"
         >
           <img
